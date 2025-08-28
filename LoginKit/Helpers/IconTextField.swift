@@ -1,0 +1,44 @@
+//
+//  IconTextField.swift
+//  FirebaseLogin
+//
+//  Created by Nguyen Quang Minh on 8/27/25.
+//
+
+import SwiftUI
+
+/// Custom Icon TextField With Background
+struct IconTextField: View {
+    var hint: String
+    var symbol: String
+    var isPassword: Bool = false
+    @Binding var value: String
+    
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: symbol)
+                .font(.callout)
+                .foregroundStyle(.gray)
+                .frame(width: 30)
+            Group {
+                if isPassword {
+                    SecureField(hint, text: $value)
+                } else {
+                    TextField(hint, text: $value)
+                }
+            }
+        }
+        .padding(.horizontal, 15)
+        .padding(.vertical, 12)
+        .background(.ultraThinMaterial)
+        .clipShape(.capsule)
+    }
+}
+
+#Preview {
+    IconTextField(
+        hint: "Email Address",
+        symbol: "envelope",
+        value: .constant("")
+    )
+}

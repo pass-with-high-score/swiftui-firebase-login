@@ -6,8 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		48426C502E5E8ED500AF1DC0 /* LoginKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48426C4F2E5E8ED500AF1DC0 /* LoginKit.swift */; };
+		48BEEF0A2E5F457600EB3E71 /* RegisterAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF092E5F457600EB3E71 /* RegisterAccount.swift */; };
+		48BEEF0C2E5F45BC00EB3E71 /* ForgotPassword.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF0B2E5F45BC00EB3E71 /* ForgotPassword.swift */; };
+		48BEEF0E2E5F45EC00EB3E71 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF0D2E5F45E400EB3E71 /* View+Extensions.swift */; };
+		48BEEF112E5F464A00EB3E71 /* IconTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF102E5F464A00EB3E71 /* IconTextField.swift */; };
+		48BEEF132E5F467E00EB3E71 /* TaskButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF122E5F467E00EB3E71 /* TaskButton.swift */; };
+		48BEEF152E5F4D5E00EB3E71 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 48BEEF142E5F4D5E00EB3E71 /* GoogleService-Info.plist */; };
+		48BEEF1C2E5F4F6F00EB3E71 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 48BEEF1B2E5F4F6F00EB3E71 /* FirebaseAuth */; };
+		48BEEF1E2E5F50A100EB3E71 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF1D2E5F50A100EB3E71 /* LoginView.swift */; };
+		48BEEF212E5F5E3B00EB3E71 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF202E5F5E3B00EB3E71 /* HomeView.swift */; };
+		48BEEF232E5F620100EB3E71 /* UserSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BEEF222E5F620000EB3E71 /* UserSession.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		48426C412E5E8DD200AF1DC0 /* FirebaseLogin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FirebaseLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48426C4F2E5E8ED500AF1DC0 /* LoginKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginKit.swift; sourceTree = "<group>"; };
+		48BEEF092E5F457600EB3E71 /* RegisterAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterAccount.swift; sourceTree = "<group>"; };
+		48BEEF0B2E5F45BC00EB3E71 /* ForgotPassword.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPassword.swift; sourceTree = "<group>"; };
+		48BEEF0D2E5F45E400EB3E71 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		48BEEF102E5F464A00EB3E71 /* IconTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconTextField.swift; sourceTree = "<group>"; };
+		48BEEF122E5F467E00EB3E71 /* TaskButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskButton.swift; sourceTree = "<group>"; };
+		48BEEF142E5F4D5E00EB3E71 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		48BEEF1D2E5F50A100EB3E71 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		48BEEF202E5F5E3B00EB3E71 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		48BEEF222E5F620000EB3E71 /* UserSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSession.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +47,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				48BEEF1C2E5F4F6F00EB3E71 /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +57,10 @@
 		48426C382E5E8DD200AF1DC0 = {
 			isa = PBXGroup;
 			children = (
+				48BEEF222E5F620000EB3E71 /* UserSession.swift */,
+				48BEEF1F2E5F5E1C00EB3E71 /* HomeKit */,
+				48BEEF142E5F4D5E00EB3E71 /* GoogleService-Info.plist */,
+				48BEEF082E5F455D00EB3E71 /* LoginKit */,
 				48426C432E5E8DD200AF1DC0 /* FirebaseLogin */,
 				48426C422E5E8DD200AF1DC0 /* Products */,
 			);
@@ -43,6 +72,36 @@
 				48426C412E5E8DD200AF1DC0 /* FirebaseLogin.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		48BEEF082E5F455D00EB3E71 /* LoginKit */ = {
+			isa = PBXGroup;
+			children = (
+				48BEEF0F2E5F462A00EB3E71 /* Helpers */,
+				48426C4F2E5E8ED500AF1DC0 /* LoginKit.swift */,
+				48BEEF1D2E5F50A100EB3E71 /* LoginView.swift */,
+				48BEEF092E5F457600EB3E71 /* RegisterAccount.swift */,
+				48BEEF0B2E5F45BC00EB3E71 /* ForgotPassword.swift */,
+				48BEEF0D2E5F45E400EB3E71 /* View+Extensions.swift */,
+			);
+			path = LoginKit;
+			sourceTree = "<group>";
+		};
+		48BEEF0F2E5F462A00EB3E71 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				48BEEF102E5F464A00EB3E71 /* IconTextField.swift */,
+				48BEEF122E5F467E00EB3E71 /* TaskButton.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		48BEEF1F2E5F5E1C00EB3E71 /* HomeKit */ = {
+			isa = PBXGroup;
+			children = (
+				48BEEF202E5F5E3B00EB3E71 /* HomeView.swift */,
+			);
+			path = HomeKit;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +124,7 @@
 			);
 			name = FirebaseLogin;
 			packageProductDependencies = (
+				48BEEF1B2E5F4F6F00EB3E71 /* FirebaseAuth */,
 			);
 			productName = FirebaseLogin;
 			productReference = 48426C412E5E8DD200AF1DC0 /* FirebaseLogin.app */;
@@ -94,6 +154,9 @@
 			);
 			mainGroup = 48426C382E5E8DD200AF1DC0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				48BEEF162E5F4E6300EB3E71 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 48426C422E5E8DD200AF1DC0 /* Products */;
 			projectDirPath = "";
@@ -109,6 +172,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				48BEEF152E5F4D5E00EB3E71 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +183,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				48BEEF132E5F467E00EB3E71 /* TaskButton.swift in Sources */,
+				48BEEF212E5F5E3B00EB3E71 /* HomeView.swift in Sources */,
+				48BEEF1E2E5F50A100EB3E71 /* LoginView.swift in Sources */,
+				48BEEF0A2E5F457600EB3E71 /* RegisterAccount.swift in Sources */,
+				48BEEF232E5F620100EB3E71 /* UserSession.swift in Sources */,
+				48426C502E5E8ED500AF1DC0 /* LoginKit.swift in Sources */,
+				48BEEF0E2E5F45EC00EB3E71 /* View+Extensions.swift in Sources */,
+				48BEEF0C2E5F45BC00EB3E71 /* ForgotPassword.swift in Sources */,
+				48BEEF112E5F464A00EB3E71 /* IconTextField.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,6 +324,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = T9WGMY76XQ;
@@ -268,6 +342,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nqmgaming.FirebaseLogin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -279,6 +354,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = T9WGMY76XQ;
@@ -296,6 +372,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nqmgaming.FirebaseLogin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -324,6 +401,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		48BEEF162E5F4E6300EB3E71 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		48BEEF1B2E5F4F6F00EB3E71 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 48BEEF162E5F4E6300EB3E71 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 48426C392E5E8DD200AF1DC0 /* Project object */;
 }
